@@ -2,7 +2,7 @@
 
 tasks = []
 
-# Function to display menu
+
 def show_menu():
     print("\n===== TO-DO LIST MENU =====")
     print("1. View Tasks")
@@ -12,7 +12,7 @@ def show_menu():
     print("5. Exit")
 
 
-# Function to view tasks
+
 def view_tasks():
     if len(tasks) == 0:
         print("\nNo tasks available.")
@@ -22,14 +22,14 @@ def view_tasks():
             print(f"{i}. {task}")
 
 
-# Function to add task
+
 def add_task():
     task = input("\nEnter new task: ")
     tasks.append(task)
     print("Task added successfully!")
 
 
-# Function to update task
+
 def update_task():
     view_tasks()
 
@@ -50,7 +50,7 @@ def update_task():
         print("Please enter a valid number.")
 
 
-# Function to delete task
+
 def delete_task():
     view_tasks()
 
